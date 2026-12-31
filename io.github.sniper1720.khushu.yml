@@ -1,4 +1,4 @@
-app-id: io.github.sniper1720.khushu
+id: io.github.sniper1720.khushu
 runtime: org.gnome.Platform
 runtime-version: "51"
 sdk: org.gnome.Sdk
@@ -26,9 +26,11 @@ modules:
         CARGO_BUILD_OFFLINE: "true"
         GETTEXT_SYSTEM: "1"
       config-opts:
+        - -Dbuildtype=release
         - -Dgenerate_locales=auto
+        - -Drequire_merged_translations=true
     sources:
       - type: archive
-        url: https://github.com/sniper1720/khushu/archive/refs/tags/v1.3.5.tar.gz
-        sha256: f426870d3ac7523ccacb5f8b0518914563521f0585961d113cf1d49e340780cc
+        url: https://github.com/sniper1720/khushu/archive/refs/tags/v1.3.6.tar.gz
+        sha256: 621cd74a34fcc2face5a236c3abd1eaafc5f51cd1c01faeea469d07028c2cabd
       - cargo-sources.json
